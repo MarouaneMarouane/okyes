@@ -1,0 +1,19 @@
+# Private credentials and customer submissions
+config.private.php
+private/
+*.log
+
+# Local archives and generated previews
+*.zip
+email-preview.html
+email-interne-preview.html
+
+# Local maintenance and editor files
+.vscode/
+*.code-workspace
+*.ps1
+update_nav.py
+
+# OS metadata
+.DS_Store
+

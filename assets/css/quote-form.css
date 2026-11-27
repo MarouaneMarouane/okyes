@@ -1,0 +1,38 @@
+#okyes-devis-page .quote-heading { margin-bottom: 28px; }
+#okyes-devis-page .quote-heading h2 { color: #fff; font-size: clamp(24px, 4vw, 36px); margin: 8px 0 12px; }
+#okyes-devis-page .quote-heading p, #okyes-devis-page .quote-service p { color: #b5b5bd; }
+#okyes-devis-page .quote-heading .quote-eyebrow { color: #f56cad; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.quote-room { padding: 20px; border: 1px solid #99416c; background: #251321; color: #fff; border-radius: 12px; margin: 0 0 24px; font-weight: 600; }
+.quote-service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.quote-options-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 18px; }
+.quote-options-grid .quote-service { margin-bottom: 0; min-width: 0; }
+.quote-options-grid .quote-fields { grid-template-columns: 1fr; }
+.quote-option-icon { color: #f56cad; margin-right: 9px; width: 24px; text-align: center; font-size: .9em; }
+.quote-service { background: #141418; border: 1px solid #34343e; border-radius: 12px; padding: 24px; margin-bottom: 18px; color: #fff; }
+#okyes-devis-page .quote-service h3 { color: #fff; font-size: 21px; margin: 0 0 12px; }
+.quote-service > strong { display: block; color: #ff8cbd; font-size: 19px; margin: 18px 0; }
+.quote-choices { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
+.quote-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+.quote-fields[hidden] { display: none; }
+.quote-fields label, .quote-service > label { display: block; color: #d2d2da; margin-bottom: 8px; font-size: 14px; }
+.quote-summary { border: 1px solid #69485c; background: #171219; border-radius: 12px; padding: 24px; margin: 24px 0; }
+#okyes-devis-page .quote-summary-title { color: #fff; font-size: 21px; margin-bottom: 16px; }
+.quote-line { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #3c303d; color: #f3edf3; }
+.quote-line > strong { text-align: right; flex-shrink: 0; }
+.quote-line small { display: block; color: #bdb3be; margin-top: 5px; }
+.quote-daily { color: #eee; font-size: 17px; margin: 20px 0 8px; }
+.quote-total { color: #ff9bc9; font-size: 26px; font-weight: 700; }
+#okyes-devis-page .quote-hint { color: #bdb3be; font-size: 14px; line-height: 1.6; margin-bottom: 10px; }
+.quote-service .okyes-pill-btn { position: relative; }
+#okyes-devis-page .okyes-card-btn, #okyes-devis-page .okyes-pill-btn { position: relative; }
+#okyes-devis-page .okyes-card-btn input, #okyes-devis-page .okyes-pill-btn input {
+    display: block !important; visibility: visible !important;
+    position: absolute; opacity: 0; width: 1px; height: 1px;
+}
+@media (max-width: 650px) {
+    .quote-service-grid, .quote-fields { grid-template-columns: 1fr; }
+    .quote-options-grid { grid-template-columns: 1fr; }
+    .quote-service, .quote-summary { padding: 18px; }
+    .quote-line { flex-direction: column; gap: 7px; }
+    .quote-line > strong { text-align: left; }
+}

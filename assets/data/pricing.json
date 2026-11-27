@@ -1,0 +1,22 @@
+{
+  "version": "2026-10-23-gammes-v2",
+  "currency": "MAD",
+  "taxBasis": "HT",
+  "period": "day",
+  "tiers": [
+    { "id": 1, "maxArea": 200, "sound": 6000, "lighting": 5000 },
+    { "id": 2, "maxArea": 400, "sound": 8000, "lighting": 9000 },
+    { "id": 3, "maxArea": 600, "sound": 10000, "lighting": 12000 }
+  ],
+  "ledTiers": [
+    { "id": 1, "maxArea": 6, "inclusive": false, "rate": 900 },
+    { "id": 2, "maxArea": 12, "inclusive": false, "rate": 750 },
+    { "id": 3, "maxArea": 24, "inclusive": true, "rate": 600 },
+    { "id": 4, "maxArea": null, "inclusive": false, "rate": 500 }
+  ],
+  "stagePerSquareMeter": 250,
+  "totemPerUnit": 2500,
+  "djPerDay": 6000,
+  "streamingPerDay": 8000,
+  "mappingPerHour": 3000
+}

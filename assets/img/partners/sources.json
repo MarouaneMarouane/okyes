@@ -1,0 +1,34 @@
+{
+  "samsung.svg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Samsung_logo_wordmark.svg",
+    "bytes": 3157
+  },
+  "indrive.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/InDrive.jpg",
+    "bytes": 17659
+  },
+  "ocp.svg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/OCP_Group.svg",
+    "bytes": 41335
+  },
+  "banque-populaire.svg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_BCP.svg",
+    "bytes": 45569
+  },
+  "grohe.svg": {
+    "source": "https://www.grohe.fr",
+    "bytes": 2796
+  },
+  "attijariwafa.webp": {
+    "url": "https://www.attijariwafabank.com/sites/default/files/styles/webp/public/2020-09/header_sticky_logo_desktop.png.webp",
+    "bytes": 7220
+  },
+  "tecno.svg": {
+    "url": "https://d13pvy8xd75yde.cloudfront.net/global/x_new/logo.svg",
+    "bytes": 1724
+  },
+  "nivea.webp": {
+    "url": "https://assets.beiersdorf.com/-/media/deployed/media-center-items/c/8/c/8/96eadc1085b84c6fb62198237616b280-original.png?ctx=FR",
+    "bytes": 11402
+  }
+}

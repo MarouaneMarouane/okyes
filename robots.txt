@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /project/OkYes/private/
+Disallow: /project/OkYes/devis1.html
+Sitemap: https://www.raji.ovh/project/OkYes/sitemap.xml

@@ -1,0 +1,5 @@
+# Apache 2.4: protect configuration, submissions and development archives.
+Options -Indexes
+<FilesMatch "(?i)(\.log$|\.zip$|\.ps1$|\.py$|\.code-workspace$|^config\.private\.php$)">
+    Require all denied
+</FilesMatch>

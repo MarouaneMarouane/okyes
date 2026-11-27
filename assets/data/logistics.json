@@ -1,0 +1,381 @@
+{
+  "origin": "Casablanca",
+  "basis": "Aller-retour, une seule fois par événement",
+  "distanceBasis": "Trajet routier aller entre centres-villes approximatifs, OSRM/OpenStreetMap, 26-10-2026",
+  "pricingRule": "500 DH HT par tranche de 100 km aller entamée ; Casablanca 0 DH, Tanger et Tétouan 2000 DH",
+  "lodgingPerNight": 1000,
+  "cities": [
+    {
+      "city": "Casablanca",
+      "aliases": [],
+      "distanceKm": 0,
+      "transportHT": 0
+    },
+    {
+      "city": "Rabat",
+      "aliases": [],
+      "distanceKm": 89,
+      "transportHT": 500
+    },
+    {
+      "city": "Marrakech",
+      "aliases": [],
+      "distanceKm": 239,
+      "transportHT": 1500
+    },
+    {
+      "city": "Fes",
+      "aliases": [
+        "Fès",
+        "Fez"
+      ],
+      "distanceKm": 297,
+      "transportHT": 1500
+    },
+    {
+      "city": "Agadir",
+      "aliases": [],
+      "distanceKm": 462,
+      "transportHT": 2500
+    },
+    {
+      "city": "Tanger",
+      "aliases": [
+        "Tangier",
+        "Tangiers"
+      ],
+      "distanceKm": 340,
+      "transportHT": 2000
+    },
+    {
+      "city": "Meknes",
+      "aliases": [
+        "Meknès"
+      ],
+      "distanceKm": 239,
+      "transportHT": 1500
+    },
+    {
+      "city": "Oujda",
+      "aliases": [],
+      "distanceKm": 610,
+      "transportHT": 3500
+    },
+    {
+      "city": "Kenitra",
+      "aliases": [
+        "Kénitra"
+      ],
+      "distanceKm": 140,
+      "transportHT": 1000
+    },
+    {
+      "city": "Tetouan",
+      "aliases": [
+        "Tétouan"
+      ],
+      "distanceKm": 391,
+      "transportHT": 2000
+    },
+    {
+      "city": "Safi",
+      "aliases": [],
+      "distanceKm": 240,
+      "transportHT": 1500
+    },
+    {
+      "city": "El Jadida",
+      "aliases": [],
+      "distanceKm": 101,
+      "transportHT": 1000
+    },
+    {
+      "city": "Beni Mellal",
+      "aliases": [
+        "Béni Mellal"
+      ],
+      "distanceKm": 217,
+      "transportHT": 1500
+    },
+    {
+      "city": "Nador",
+      "aliases": [],
+      "distanceKm": 598,
+      "transportHT": 3000
+    },
+    {
+      "city": "Taza",
+      "aliases": [],
+      "distanceKm": 402,
+      "transportHT": 2500
+    },
+    {
+      "city": "Khouribga",
+      "aliases": [],
+      "distanceKm": 120,
+      "transportHT": 1000
+    },
+    {
+      "city": "Settat",
+      "aliases": [],
+      "distanceKm": 72,
+      "transportHT": 500
+    },
+    {
+      "city": "Larache",
+      "aliases": [],
+      "distanceKm": 262,
+      "transportHT": 1500
+    },
+    {
+      "city": "Ksar El Kebir",
+      "aliases": [],
+      "distanceKm": 284,
+      "transportHT": 1500
+    },
+    {
+      "city": "Khemisset",
+      "aliases": [],
+      "distanceKm": 181,
+      "transportHT": 1000
+    },
+    {
+      "city": "Guelmim",
+      "aliases": [],
+      "distanceKm": 633,
+      "transportHT": 3500
+    },
+    {
+      "city": "Berkane",
+      "aliases": [],
+      "distanceKm": 606,
+      "transportHT": 3500
+    },
+    {
+      "city": "Taourirt",
+      "aliases": [],
+      "distanceKm": 517,
+      "transportHT": 3000
+    },
+    {
+      "city": "Sidi Kacem",
+      "aliases": [],
+      "distanceKm": 225,
+      "transportHT": 1500
+    },
+    {
+      "city": "Sidi Slimane",
+      "aliases": [],
+      "distanceKm": 204,
+      "transportHT": 1500
+    },
+    {
+      "city": "Errachidia",
+      "aliases": [],
+      "distanceKm": 528,
+      "transportHT": 3000
+    },
+    {
+      "city": "Ouarzazate",
+      "aliases": [],
+      "distanceKm": 428,
+      "transportHT": 2500
+    },
+    {
+      "city": "Taroudant",
+      "aliases": [],
+      "distanceKm": 479,
+      "transportHT": 2500
+    },
+    {
+      "city": "Essaouira",
+      "aliases": [],
+      "distanceKm": 361,
+      "transportHT": 2000
+    },
+    {
+      "city": "Tiznit",
+      "aliases": [],
+      "distanceKm": 533,
+      "transportHT": 3000
+    },
+    {
+      "city": "Inezgane",
+      "aliases": [],
+      "distanceKm": 455,
+      "transportHT": 2500
+    },
+    {
+      "city": "Ait Melloul",
+      "aliases": [
+        "Aït Melloul"
+      ],
+      "distanceKm": 456,
+      "transportHT": 2500
+    },
+    {
+      "city": "Mohammedia",
+      "aliases": [],
+      "distanceKm": 26,
+      "transportHT": 500
+    },
+    {
+      "city": "Temara",
+      "aliases": [
+        "Témara"
+      ],
+      "distanceKm": 78,
+      "transportHT": 500
+    },
+    {
+      "city": "Sale",
+      "aliases": [
+        "Salé"
+      ],
+      "distanceKm": 95,
+      "transportHT": 500
+    },
+    {
+      "city": "Sefrou",
+      "aliases": [],
+      "distanceKm": 315,
+      "transportHT": 2000
+    },
+    {
+      "city": "Ifrane",
+      "aliases": [],
+      "distanceKm": 295,
+      "transportHT": 1500
+    },
+    {
+      "city": "Azrou",
+      "aliases": [],
+      "distanceKm": 297,
+      "transportHT": 1500
+    },
+    {
+      "city": "Midelt",
+      "aliases": [],
+      "distanceKm": 390,
+      "transportHT": 2000
+    },
+    {
+      "city": "Chefchaouen",
+      "aliases": [],
+      "distanceKm": 339,
+      "transportHT": 2000
+    },
+    {
+      "city": "Al Hoceima",
+      "aliases": [],
+      "distanceKm": 555,
+      "transportHT": 3000
+    },
+    {
+      "city": "Fnideq",
+      "aliases": [],
+      "distanceKm": 400,
+      "transportHT": 2000
+    },
+    {
+      "city": "Martil",
+      "aliases": [],
+      "distanceKm": 401,
+      "transportHT": 2500
+    },
+    {
+      "city": "Asilah",
+      "aliases": [],
+      "distanceKm": 298,
+      "transportHT": 1500
+    },
+    {
+      "city": "Dakhla",
+      "aliases": [],
+      "distanceKm": 1600,
+      "transportHT": 8000
+    },
+    {
+      "city": "Laayoune",
+      "aliases": [
+        "Laâyoune"
+      ],
+      "distanceKm": 1094,
+      "transportHT": 5500
+    },
+    {
+      "city": "Smara",
+      "aliases": [],
+      "distanceKm": 989,
+      "transportHT": 5000
+    },
+    {
+      "city": "Tan-Tan",
+      "aliases": [
+        "Tan Tan"
+      ],
+      "distanceKm": 759,
+      "transportHT": 4000
+    },
+    {
+      "city": "Sidi Ifni",
+      "aliases": [],
+      "distanceKm": 606,
+      "transportHT": 3500
+    },
+    {
+      "city": "Youssoufia",
+      "aliases": [],
+      "distanceKm": 229,
+      "transportHT": 1500
+    },
+    {
+      "city": "Oued Zem",
+      "aliases": [],
+      "distanceKm": 149,
+      "transportHT": 1000
+    },
+    {
+      "city": "Fquih Ben Salah",
+      "aliases": [],
+      "distanceKm": 170,
+      "transportHT": 1000
+    },
+    {
+      "city": "Tiflet",
+      "aliases": [],
+      "distanceKm": 153,
+      "transportHT": 1000
+    },
+    {
+      "city": "Skhirat",
+      "aliases": [],
+      "distanceKm": 64,
+      "transportHT": 500
+    },
+    {
+      "city": "Bouznika",
+      "aliases": [],
+      "distanceKm": 51,
+      "transportHT": 500
+    },
+    {
+      "city": "Ouezzane",
+      "aliases": [],
+      "distanceKm": 269,
+      "transportHT": 1500
+    },
+    {
+      "city": "Guercif",
+      "aliases": [],
+      "distanceKm": 475,
+      "transportHT": 2500
+    },
+    {
+      "city": "Jerada",
+      "aliases": [],
+      "distanceKm": 617,
+      "transportHT": 3500
+    }
+  ]
+}
